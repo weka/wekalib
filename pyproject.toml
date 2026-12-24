@@ -1,3 +1,15 @@
 [build-system]
 requires = ["setuptools", "wheel", "versioneer"]
 build-backend = "setuptools.build_meta"
+
+[tool.semantic_release]
+tag_format = "v{version}"
+allow_zero_version = false
+commit_parser = "conventional"
+
+[tool.semantic_release.branches.main]
+match = "^(main|master)$"
+
+[tool.semantic_release.commit_parser_options]
+minor_tags = ["feat"]
+patch_tags = ["fix", "perf"]
