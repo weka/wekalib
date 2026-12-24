@@ -325,7 +325,7 @@ class WekaApi():
             return self._format_response(method, response_object)
         elif response.status == httpclient.MOVED_PERMANENTLY:
             oldhost = self._host
-            self._scheme, self._host, self._port, self._path = self._parse_url(response.getheader('Location'))
+            self._scheme, self._host, self._port, self._path = self._parse_url(response.headers.get('Location'))
             log.debug("redirection: {} moved to {}".format(oldhost, self._host))
         else:
             log.error(f"Other error on {self._host}, status={response.status}, reason={response.reason}")

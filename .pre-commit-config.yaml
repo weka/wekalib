@@ -1,7 +1,7 @@
 default_install_hook_types: [pre-commit, commit-msg]
 
-# Pre-existing file, not yet formatted; drop it from here in the PR that formats it.
-exclude: ^setup\.cfg$
+# Pre-existing files, not yet formatted; drop a file from here in the PR that formats it.
+exclude: ^(setup\.cfg|setup\.py|wekalib/wekaapi\.py)$
 
 repos:
 - repo: https://github.com/pre-commit/pre-commit-hooks

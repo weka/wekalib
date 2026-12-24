@@ -35,7 +35,7 @@ setup(name='wekalib',
                         '*.tests', '*.tests.*')
       ),
       install_requires=[
-          'python-dateutil~=2.8.2', 'urllib3~=1.26.8'
+          'python-dateutil~=2.8.2', 'urllib3>=1.26.8,<3'
       ],
       classifiers=[
           'Development Status :: 5 - Production/Stable',
